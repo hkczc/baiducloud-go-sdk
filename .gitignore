@@ -1,0 +1,10 @@
+.idea
+logs
+output
+example
+.DS_Store
+go.iml
+src
+.vscode
+services/*/config-online.json
+services/*/config.json
